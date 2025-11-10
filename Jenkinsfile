@@ -33,10 +33,5 @@ pipeline {
       }
     }
 
-    stage('Trigger ArgoCD Sync') {
-      steps {
-        sh "curl -X POST https://argocd-server/api/v1/applications/wordpress/sync --header 'Authorization: Bearer <ARGO_TOKEN>'"
-      }
-    }
   }
 }
